@@ -3,7 +3,7 @@ Run:  streamlit run app.py"""
 import streamlit as st
 from web import common
 
-st.set_page_config(page_title="MNIST Study", page_icon="🔢", layout="wide")
+st.set_page_config(page_title="MNIST Study", page_icon="🔢", layout="wide", initial_sidebar_state=280)
 common.style()
 P = lambda f, t, i: st.Page(f"web/{f}.py", title=t, icon=i, default=f == "overview")
 st.navigation({

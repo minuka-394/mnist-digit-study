@@ -10,7 +10,6 @@ CSS = """<style>
 @keyframes rise {from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:none}}
 @keyframes flow {0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%}}
 .block-container{padding:2rem 1.2rem;max-width:1250px}
-[data-testid="stSidebar"][aria-expanded="true"]{min-width:285px!important;max-width:285px!important}
 .block-container [data-testid="stElementContainer"]{animation:rise .5s ease both}
 .journey{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
 .journey>div{flex:1 1 190px;background:#fff;border-left:6px solid #6d28d9;border-radius:14px;padding:14px 16px;
@@ -58,7 +57,7 @@ def record(row, path):
     pd.concat([old, new] if old is not None else [new]).to_csv(path, index=False)
 
 def chart(fig, height=440):
-    fig.update_layout(height=height, margin=dict(l=10, r=10, t=55, b=10), font_size=17, title_font_size=21)
+    fig.update_layout(height=height, margin=dict(l=10, r=10, t=55, b=10), font_size=14, title_font_size=17)
     st.plotly_chart(fig)
 
 def heat(m, x, y, title, xl, yl):
