@@ -1,0 +1,19 @@
+model,accuracy_now,accuracy_saved
+Logistic Regression,0.9245,0.9245
+LDA,0.8715,0.8715
+QDA,0.9652,0.9652
+Naive Bayes,0.8788,0.8788
+k-NN,0.9741,0.9741
+Linear SVM,0.917,0.917
+SVM (RBF),0.9844,0.9844
+Decision Tree,0.8775,0.8775
+Random Forest,0.9698,0.9698
+Extra Trees,0.9717,0.9717
+Gradient Boosting,0.9696,0.9696
+Autoencoder + classifier,0.898,0.898
+MLP (PyTorch),0.9786,0.9786
+RNN: LSTM,0.9839,0.9839
+RNN: GRU,0.9867,0.9867
+CNN (PyTorch),0.9897,0.9897
+CNN + augmentation,0.9942,0.9942
+CNN + noise training,0.991,0.991

@@ -1,0 +1,16 @@
+preprocessing,model,val_acc
+Scaled 0-1 (used),k-NN,0.9474
+Scaled 0-1 (used),Logistic Regression,0.908
+Scaled 0-1 (used),SVM (RBF),0.9686
+Binary (1 bit),k-NN,0.9296
+Binary (1 bit),Logistic Regression,0.8994
+Binary (1 bit),SVM (RBF),0.9626
+Deskewed,k-NN,0.9746
+Deskewed,Logistic Regression,0.9464
+Deskewed,SVM (RBF),0.9798
+Row + column sums (56),k-NN,0.8466
+Row + column sums (56),Logistic Regression,0.7366
+Row + column sums (56),SVM (RBF),0.8968
+4x4 block means (49),k-NN,0.9304
+4x4 block means (49),Logistic Regression,0.8534
+4x4 block means (49),SVM (RBF),0.9554

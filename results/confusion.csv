@@ -1,0 +1,1901 @@
+model,true,predicted,count
+Logistic Regression,0,0,959
+Logistic Regression,0,1,0
+Logistic Regression,0,2,1
+Logistic Regression,0,3,2
+Logistic Regression,0,4,1
+Logistic Regression,0,5,8
+Logistic Regression,0,6,5
+Logistic Regression,0,7,3
+Logistic Regression,0,8,1
+Logistic Regression,0,9,0
+Logistic Regression,1,0,0
+Logistic Regression,1,1,1112
+Logistic Regression,1,2,3
+Logistic Regression,1,3,1
+Logistic Regression,1,4,0
+Logistic Regression,1,5,1
+Logistic Regression,1,6,4
+Logistic Regression,1,7,2
+Logistic Regression,1,8,12
+Logistic Regression,1,9,0
+Logistic Regression,2,0,6
+Logistic Regression,2,1,9
+Logistic Regression,2,2,925
+Logistic Regression,2,3,18
+Logistic Regression,2,4,7
+Logistic Regression,2,5,3
+Logistic Regression,2,6,14
+Logistic Regression,2,7,8
+Logistic Regression,2,8,39
+Logistic Regression,2,9,3
+Logistic Regression,3,0,4
+Logistic Regression,3,1,1
+Logistic Regression,3,2,17
+Logistic Regression,3,3,920
+Logistic Regression,3,4,0
+Logistic Regression,3,5,23
+Logistic Regression,3,6,4
+Logistic Regression,3,7,11
+Logistic Regression,3,8,21
+Logistic Regression,3,9,9
+Logistic Regression,4,0,1
+Logistic Regression,4,1,3
+Logistic Regression,4,2,8
+Logistic Regression,4,3,3
+Logistic Regression,4,4,910
+Logistic Regression,4,5,0
+Logistic Regression,4,6,8
+Logistic Regression,4,7,7
+Logistic Regression,4,8,8
+Logistic Regression,4,9,34
+Logistic Regression,5,0,9
+Logistic Regression,5,1,2
+Logistic Regression,5,2,3
+Logistic Regression,5,3,38
+Logistic Regression,5,4,10
+Logistic Regression,5,5,781
+Logistic Regression,5,6,15
+Logistic Regression,5,7,6
+Logistic Regression,5,8,25
+Logistic Regression,5,9,3
+Logistic Regression,6,0,10
+Logistic Regression,6,1,3
+Logistic Regression,6,2,6
+Logistic Regression,6,3,3
+Logistic Regression,6,4,8
+Logistic Regression,6,5,17
+Logistic Regression,6,6,908
+Logistic Regression,6,7,2
+Logistic Regression,6,8,1
+Logistic Regression,6,9,0
+Logistic Regression,7,0,1
+Logistic Regression,7,1,7
+Logistic Regression,7,2,24
+Logistic Regression,7,3,7
+Logistic Regression,7,4,8
+Logistic Regression,7,5,1
+Logistic Regression,7,6,0
+Logistic Regression,7,7,946
+Logistic Regression,7,8,4
+Logistic Regression,7,9,30
+Logistic Regression,8,0,9
+Logistic Regression,8,1,12
+Logistic Regression,8,2,8
+Logistic Regression,8,3,27
+Logistic Regression,8,4,8
+Logistic Regression,8,5,25
+Logistic Regression,8,6,10
+Logistic Regression,8,7,8
+Logistic Regression,8,8,856
+Logistic Regression,8,9,11
+Logistic Regression,9,0,9
+Logistic Regression,9,1,8
+Logistic Regression,9,2,0
+Logistic Regression,9,3,10
+Logistic Regression,9,4,23
+Logistic Regression,9,5,5
+Logistic Regression,9,6,0
+Logistic Regression,9,7,19
+Logistic Regression,9,8,7
+Logistic Regression,9,9,928
+LDA,0,0,941
+LDA,0,1,0
+LDA,0,2,0
+LDA,0,3,4
+LDA,0,4,2
+LDA,0,5,12
+LDA,0,6,9
+LDA,0,7,1
+LDA,0,8,10
+LDA,0,9,1
+LDA,1,0,0
+LDA,1,1,1094
+LDA,1,2,4
+LDA,1,3,4
+LDA,1,4,2
+LDA,1,5,2
+LDA,1,6,3
+LDA,1,7,0
+LDA,1,8,26
+LDA,1,9,0
+LDA,2,0,15
+LDA,2,1,31
+LDA,2,2,815
+LDA,2,3,32
+LDA,2,4,23
+LDA,2,5,6
+LDA,2,6,38
+LDA,2,7,8
+LDA,2,8,59
+LDA,2,9,5
+LDA,3,0,5
+LDA,3,1,6
+LDA,3,2,24
+LDA,3,3,882
+LDA,3,4,4
+LDA,3,5,24
+LDA,3,6,4
+LDA,3,7,17
+LDA,3,8,30
+LDA,3,9,14
+LDA,4,0,0
+LDA,4,1,12
+LDA,4,2,6
+LDA,4,3,0
+LDA,4,4,888
+LDA,4,5,4
+LDA,4,6,7
+LDA,4,7,1
+LDA,4,8,10
+LDA,4,9,54
+LDA,5,0,10
+LDA,5,1,8
+LDA,5,2,4
+LDA,5,3,45
+LDA,5,4,13
+LDA,5,5,732
+LDA,5,6,15
+LDA,5,7,10
+LDA,5,8,38
+LDA,5,9,17
+LDA,6,0,12
+LDA,6,1,8
+LDA,6,2,11
+LDA,6,3,0
+LDA,6,4,25
+LDA,6,5,27
+LDA,6,6,857
+LDA,6,7,0
+LDA,6,8,18
+LDA,6,9,0
+LDA,7,0,2
+LDA,7,1,29
+LDA,7,2,16
+LDA,7,3,9
+LDA,7,4,23
+LDA,7,5,2
+LDA,7,6,0
+LDA,7,7,861
+LDA,7,8,4
+LDA,7,9,82
+LDA,8,0,7
+LDA,8,1,27
+LDA,8,2,8
+LDA,8,3,26
+LDA,8,4,20
+LDA,8,5,56
+LDA,8,6,10
+LDA,8,7,4
+LDA,8,8,788
+LDA,8,9,28
+LDA,9,0,9
+LDA,9,1,8
+LDA,9,2,1
+LDA,9,3,13
+LDA,9,4,65
+LDA,9,5,6
+LDA,9,6,0
+LDA,9,7,36
+LDA,9,8,14
+LDA,9,9,857
+QDA,0,0,971
+QDA,0,1,0
+QDA,0,2,1
+QDA,0,3,0
+QDA,0,4,0
+QDA,0,5,2
+QDA,0,6,1
+QDA,0,7,1
+QDA,0,8,4
+QDA,0,9,0
+QDA,1,0,0
+QDA,1,1,1109
+QDA,1,2,11
+QDA,1,3,0
+QDA,1,4,2
+QDA,1,5,2
+QDA,1,6,1
+QDA,1,7,0
+QDA,1,8,10
+QDA,1,9,0
+QDA,2,0,2
+QDA,2,1,0
+QDA,2,2,1001
+QDA,2,3,2
+QDA,2,4,3
+QDA,2,5,0
+QDA,2,6,2
+QDA,2,7,3
+QDA,2,8,19
+QDA,2,9,0
+QDA,3,0,3
+QDA,3,1,0
+QDA,3,2,9
+QDA,3,3,968
+QDA,3,4,0
+QDA,3,5,6
+QDA,3,6,0
+QDA,3,7,2
+QDA,3,8,18
+QDA,3,9,4
+QDA,4,0,2
+QDA,4,1,0
+QDA,4,2,3
+QDA,4,3,0
+QDA,4,4,965
+QDA,4,5,0
+QDA,4,6,3
+QDA,4,7,2
+QDA,4,8,2
+QDA,4,9,5
+QDA,5,0,2
+QDA,5,1,0
+QDA,5,2,1
+QDA,5,3,15
+QDA,5,4,0
+QDA,5,5,863
+QDA,5,6,2
+QDA,5,7,1
+QDA,5,8,8
+QDA,5,9,0
+QDA,6,0,8
+QDA,6,1,1
+QDA,6,2,2
+QDA,6,3,0
+QDA,6,4,3
+QDA,6,5,12
+QDA,6,6,926
+QDA,6,7,0
+QDA,6,8,6
+QDA,6,9,0
+QDA,7,0,1
+QDA,7,1,7
+QDA,7,2,28
+QDA,7,3,1
+QDA,7,4,3
+QDA,7,5,2
+QDA,7,6,0
+QDA,7,7,956
+QDA,7,8,9
+QDA,7,9,21
+QDA,8,0,4
+QDA,8,1,0
+QDA,8,2,8
+QDA,8,3,11
+QDA,8,4,1
+QDA,8,5,4
+QDA,8,6,1
+QDA,8,7,2
+QDA,8,8,935
+QDA,8,9,8
+QDA,9,0,6
+QDA,9,1,4
+QDA,9,2,8
+QDA,9,3,6
+QDA,9,4,7
+QDA,9,5,2
+QDA,9,6,0
+QDA,9,7,4
+QDA,9,8,14
+QDA,9,9,958
+Naive Bayes,0,0,921
+Naive Bayes,0,1,0
+Naive Bayes,0,2,8
+Naive Bayes,0,3,6
+Naive Bayes,0,4,0
+Naive Bayes,0,5,32
+Naive Bayes,0,6,9
+Naive Bayes,0,7,3
+Naive Bayes,0,8,1
+Naive Bayes,0,9,0
+Naive Bayes,1,0,0
+Naive Bayes,1,1,1065
+Naive Bayes,1,2,24
+Naive Bayes,1,3,4
+Naive Bayes,1,4,0
+Naive Bayes,1,5,15
+Naive Bayes,1,6,7
+Naive Bayes,1,7,1
+Naive Bayes,1,8,17
+Naive Bayes,1,9,2
+Naive Bayes,2,0,16
+Naive Bayes,2,1,1
+Naive Bayes,2,2,872
+Naive Bayes,2,3,30
+Naive Bayes,2,4,17
+Naive Bayes,2,5,9
+Naive Bayes,2,6,13
+Naive Bayes,2,7,15
+Naive Bayes,2,8,53
+Naive Bayes,2,9,6
+Naive Bayes,3,0,4
+Naive Bayes,3,1,1
+Naive Bayes,3,2,22
+Naive Bayes,3,3,872
+Naive Bayes,3,4,3
+Naive Bayes,3,5,39
+Naive Bayes,3,6,6
+Naive Bayes,3,7,16
+Naive Bayes,3,8,34
+Naive Bayes,3,9,13
+Naive Bayes,4,0,1
+Naive Bayes,4,1,4
+Naive Bayes,4,2,16
+Naive Bayes,4,3,1
+Naive Bayes,4,4,855
+Naive Bayes,4,5,9
+Naive Bayes,4,6,12
+Naive Bayes,4,7,5
+Naive Bayes,4,8,7
+Naive Bayes,4,9,72
+Naive Bayes,5,0,5
+Naive Bayes,5,1,2
+Naive Bayes,5,2,7
+Naive Bayes,5,3,56
+Naive Bayes,5,4,12
+Naive Bayes,5,5,762
+Naive Bayes,5,6,10
+Naive Bayes,5,7,7
+Naive Bayes,5,8,27
+Naive Bayes,5,9,4
+Naive Bayes,6,0,5
+Naive Bayes,6,1,2
+Naive Bayes,6,2,14
+Naive Bayes,6,3,3
+Naive Bayes,6,4,11
+Naive Bayes,6,5,42
+Naive Bayes,6,6,877
+Naive Bayes,6,7,0
+Naive Bayes,6,8,2
+Naive Bayes,6,9,2
+Naive Bayes,7,0,2
+Naive Bayes,7,1,23
+Naive Bayes,7,2,33
+Naive Bayes,7,3,5
+Naive Bayes,7,4,29
+Naive Bayes,7,5,6
+Naive Bayes,7,6,4
+Naive Bayes,7,7,874
+Naive Bayes,7,8,9
+Naive Bayes,7,9,43
+Naive Bayes,8,0,9
+Naive Bayes,8,1,2
+Naive Bayes,8,2,17
+Naive Bayes,8,3,40
+Naive Bayes,8,4,10
+Naive Bayes,8,5,42
+Naive Bayes,8,6,5
+Naive Bayes,8,7,8
+Naive Bayes,8,8,828
+Naive Bayes,8,9,13
+Naive Bayes,9,0,12
+Naive Bayes,9,1,4
+Naive Bayes,9,2,14
+Naive Bayes,9,3,10
+Naive Bayes,9,4,57
+Naive Bayes,9,5,16
+Naive Bayes,9,6,1
+Naive Bayes,9,7,21
+Naive Bayes,9,8,12
+Naive Bayes,9,9,862
+k-NN,0,0,973
+k-NN,0,1,1
+k-NN,0,2,1
+k-NN,0,3,0
+k-NN,0,4,0
+k-NN,0,5,1
+k-NN,0,6,3
+k-NN,0,7,1
+k-NN,0,8,0
+k-NN,0,9,0
+k-NN,1,0,0
+k-NN,1,1,1131
+k-NN,1,2,3
+k-NN,1,3,0
+k-NN,1,4,0
+k-NN,1,5,0
+k-NN,1,6,0
+k-NN,1,7,0
+k-NN,1,8,0
+k-NN,1,9,1
+k-NN,2,0,8
+k-NN,2,1,1
+k-NN,2,2,1005
+k-NN,2,3,1
+k-NN,2,4,2
+k-NN,2,5,0
+k-NN,2,6,0
+k-NN,2,7,12
+k-NN,2,8,3
+k-NN,2,9,0
+k-NN,3,0,0
+k-NN,3,1,0
+k-NN,3,2,3
+k-NN,3,3,973
+k-NN,3,4,1
+k-NN,3,5,13
+k-NN,3,6,0
+k-NN,3,7,7
+k-NN,3,8,9
+k-NN,3,9,4
+k-NN,4,0,1
+k-NN,4,1,3
+k-NN,4,2,0
+k-NN,4,3,0
+k-NN,4,4,954
+k-NN,4,5,0
+k-NN,4,6,5
+k-NN,4,7,1
+k-NN,4,8,0
+k-NN,4,9,18
+k-NN,5,0,3
+k-NN,5,1,0
+k-NN,5,2,0
+k-NN,5,3,7
+k-NN,5,4,2
+k-NN,5,5,871
+k-NN,5,6,5
+k-NN,5,7,1
+k-NN,5,8,1
+k-NN,5,9,2
+k-NN,6,0,5
+k-NN,6,1,4
+k-NN,6,2,0
+k-NN,6,3,0
+k-NN,6,4,3
+k-NN,6,5,2
+k-NN,6,6,944
+k-NN,6,7,0
+k-NN,6,8,0
+k-NN,6,9,0
+k-NN,7,0,0
+k-NN,7,1,20
+k-NN,7,2,7
+k-NN,7,3,1
+k-NN,7,4,3
+k-NN,7,5,0
+k-NN,7,6,0
+k-NN,7,7,991
+k-NN,7,8,0
+k-NN,7,9,6
+k-NN,8,0,4
+k-NN,8,1,0
+k-NN,8,2,4
+k-NN,8,3,14
+k-NN,8,4,4
+k-NN,8,5,7
+k-NN,8,6,3
+k-NN,8,7,3
+k-NN,8,8,932
+k-NN,8,9,3
+k-NN,9,0,3
+k-NN,9,1,5
+k-NN,9,2,3
+k-NN,9,3,5
+k-NN,9,4,7
+k-NN,9,5,6
+k-NN,9,6,1
+k-NN,9,7,8
+k-NN,9,8,4
+k-NN,9,9,967
+Linear SVM,0,0,961
+Linear SVM,0,1,0
+Linear SVM,0,2,3
+Linear SVM,0,3,2
+Linear SVM,0,4,0
+Linear SVM,0,5,4
+Linear SVM,0,6,5
+Linear SVM,0,7,2
+Linear SVM,0,8,1
+Linear SVM,0,9,2
+Linear SVM,1,0,0
+Linear SVM,1,1,1112
+Linear SVM,1,2,3
+Linear SVM,1,3,2
+Linear SVM,1,4,0
+Linear SVM,1,5,1
+Linear SVM,1,6,5
+Linear SVM,1,7,1
+Linear SVM,1,8,11
+Linear SVM,1,9,0
+Linear SVM,2,0,9
+Linear SVM,2,1,10
+Linear SVM,2,2,913
+Linear SVM,2,3,20
+Linear SVM,2,4,10
+Linear SVM,2,5,6
+Linear SVM,2,6,11
+Linear SVM,2,7,11
+Linear SVM,2,8,38
+Linear SVM,2,9,4
+Linear SVM,3,0,4
+Linear SVM,3,1,0
+Linear SVM,3,2,18
+Linear SVM,3,3,918
+Linear SVM,3,4,3
+Linear SVM,3,5,21
+Linear SVM,3,6,4
+Linear SVM,3,7,12
+Linear SVM,3,8,22
+Linear SVM,3,9,8
+Linear SVM,4,0,1
+Linear SVM,4,1,3
+Linear SVM,4,2,4
+Linear SVM,4,3,2
+Linear SVM,4,4,911
+Linear SVM,4,5,0
+Linear SVM,4,6,10
+Linear SVM,4,7,3
+Linear SVM,4,8,5
+Linear SVM,4,9,43
+Linear SVM,5,0,10
+Linear SVM,5,1,2
+Linear SVM,5,2,1
+Linear SVM,5,3,43
+Linear SVM,5,4,13
+Linear SVM,5,5,759
+Linear SVM,5,6,18
+Linear SVM,5,7,7
+Linear SVM,5,8,30
+Linear SVM,5,9,9
+Linear SVM,6,0,9
+Linear SVM,6,1,3
+Linear SVM,6,2,7
+Linear SVM,6,3,2
+Linear SVM,6,4,6
+Linear SVM,6,5,19
+Linear SVM,6,6,910
+Linear SVM,6,7,0
+Linear SVM,6,8,2
+Linear SVM,6,9,0
+Linear SVM,7,0,2
+Linear SVM,7,1,10
+Linear SVM,7,2,19
+Linear SVM,7,3,7
+Linear SVM,7,4,8
+Linear SVM,7,5,1
+Linear SVM,7,6,1
+Linear SVM,7,7,947
+Linear SVM,7,8,4
+Linear SVM,7,9,29
+Linear SVM,8,0,10
+Linear SVM,8,1,12
+Linear SVM,8,2,6
+Linear SVM,8,3,22
+Linear SVM,8,4,14
+Linear SVM,8,5,33
+Linear SVM,8,6,9
+Linear SVM,8,7,11
+Linear SVM,8,8,844
+Linear SVM,8,9,13
+Linear SVM,9,0,7
+Linear SVM,9,1,8
+Linear SVM,9,2,2
+Linear SVM,9,3,14
+Linear SVM,9,4,34
+Linear SVM,9,5,12
+Linear SVM,9,6,0
+Linear SVM,9,7,26
+Linear SVM,9,8,11
+Linear SVM,9,9,895
+SVM (RBF),0,0,974
+SVM (RBF),0,1,0
+SVM (RBF),0,2,0
+SVM (RBF),0,3,0
+SVM (RBF),0,4,0
+SVM (RBF),0,5,2
+SVM (RBF),0,6,1
+SVM (RBF),0,7,1
+SVM (RBF),0,8,2
+SVM (RBF),0,9,0
+SVM (RBF),1,0,0
+SVM (RBF),1,1,1129
+SVM (RBF),1,2,2
+SVM (RBF),1,3,1
+SVM (RBF),1,4,0
+SVM (RBF),1,5,1
+SVM (RBF),1,6,0
+SVM (RBF),1,7,0
+SVM (RBF),1,8,1
+SVM (RBF),1,9,1
+SVM (RBF),2,0,6
+SVM (RBF),2,1,0
+SVM (RBF),2,2,1013
+SVM (RBF),2,3,0
+SVM (RBF),2,4,1
+SVM (RBF),2,5,0
+SVM (RBF),2,6,2
+SVM (RBF),2,7,4
+SVM (RBF),2,8,6
+SVM (RBF),2,9,0
+SVM (RBF),3,0,0
+SVM (RBF),3,1,0
+SVM (RBF),3,2,2
+SVM (RBF),3,3,996
+SVM (RBF),3,4,1
+SVM (RBF),3,5,4
+SVM (RBF),3,6,0
+SVM (RBF),3,7,2
+SVM (RBF),3,8,3
+SVM (RBF),3,9,2
+SVM (RBF),4,0,0
+SVM (RBF),4,1,1
+SVM (RBF),4,2,2
+SVM (RBF),4,3,0
+SVM (RBF),4,4,965
+SVM (RBF),4,5,0
+SVM (RBF),4,6,3
+SVM (RBF),4,7,2
+SVM (RBF),4,8,1
+SVM (RBF),4,9,8
+SVM (RBF),5,0,2
+SVM (RBF),5,1,0
+SVM (RBF),5,2,0
+SVM (RBF),5,3,6
+SVM (RBF),5,4,1
+SVM (RBF),5,5,875
+SVM (RBF),5,6,2
+SVM (RBF),5,7,1
+SVM (RBF),5,8,2
+SVM (RBF),5,9,3
+SVM (RBF),6,0,6
+SVM (RBF),6,1,2
+SVM (RBF),6,2,1
+SVM (RBF),6,3,0
+SVM (RBF),6,4,2
+SVM (RBF),6,5,4
+SVM (RBF),6,6,941
+SVM (RBF),6,7,0
+SVM (RBF),6,8,2
+SVM (RBF),6,9,0
+SVM (RBF),7,0,1
+SVM (RBF),7,1,4
+SVM (RBF),7,2,8
+SVM (RBF),7,3,2
+SVM (RBF),7,4,1
+SVM (RBF),7,5,0
+SVM (RBF),7,6,0
+SVM (RBF),7,7,1007
+SVM (RBF),7,8,1
+SVM (RBF),7,9,4
+SVM (RBF),8,0,1
+SVM (RBF),8,1,0
+SVM (RBF),8,2,2
+SVM (RBF),8,3,4
+SVM (RBF),8,4,0
+SVM (RBF),8,5,0
+SVM (RBF),8,6,2
+SVM (RBF),8,7,2
+SVM (RBF),8,8,960
+SVM (RBF),8,9,3
+SVM (RBF),9,0,1
+SVM (RBF),9,1,3
+SVM (RBF),9,2,0
+SVM (RBF),9,3,6
+SVM (RBF),9,4,6
+SVM (RBF),9,5,4
+SVM (RBF),9,6,1
+SVM (RBF),9,7,3
+SVM (RBF),9,8,1
+SVM (RBF),9,9,984
+Decision Tree,0,0,917
+Decision Tree,0,1,1
+Decision Tree,0,2,11
+Decision Tree,0,3,4
+Decision Tree,0,4,3
+Decision Tree,0,5,16
+Decision Tree,0,6,12
+Decision Tree,0,7,5
+Decision Tree,0,8,7
+Decision Tree,0,9,4
+Decision Tree,1,0,1
+Decision Tree,1,1,1098
+Decision Tree,1,2,5
+Decision Tree,1,3,7
+Decision Tree,1,4,7
+Decision Tree,1,5,1
+Decision Tree,1,6,7
+Decision Tree,1,7,0
+Decision Tree,1,8,7
+Decision Tree,1,9,2
+Decision Tree,2,0,12
+Decision Tree,2,1,20
+Decision Tree,2,2,873
+Decision Tree,2,3,31
+Decision Tree,2,4,8
+Decision Tree,2,5,11
+Decision Tree,2,6,14
+Decision Tree,2,7,28
+Decision Tree,2,8,23
+Decision Tree,2,9,12
+Decision Tree,3,0,6
+Decision Tree,3,1,7
+Decision Tree,3,2,24
+Decision Tree,3,3,855
+Decision Tree,3,4,6
+Decision Tree,3,5,40
+Decision Tree,3,6,9
+Decision Tree,3,7,14
+Decision Tree,3,8,31
+Decision Tree,3,9,18
+Decision Tree,4,0,6
+Decision Tree,4,1,6
+Decision Tree,4,2,7
+Decision Tree,4,3,8
+Decision Tree,4,4,875
+Decision Tree,4,5,5
+Decision Tree,4,6,11
+Decision Tree,4,7,3
+Decision Tree,4,8,22
+Decision Tree,4,9,39
+Decision Tree,5,0,14
+Decision Tree,5,1,6
+Decision Tree,5,2,8
+Decision Tree,5,3,37
+Decision Tree,5,4,12
+Decision Tree,5,5,734
+Decision Tree,5,6,27
+Decision Tree,5,7,10
+Decision Tree,5,8,21
+Decision Tree,5,9,23
+Decision Tree,6,0,12
+Decision Tree,6,1,8
+Decision Tree,6,2,15
+Decision Tree,6,3,8
+Decision Tree,6,4,16
+Decision Tree,6,5,27
+Decision Tree,6,6,853
+Decision Tree,6,7,2
+Decision Tree,6,8,14
+Decision Tree,6,9,3
+Decision Tree,7,0,2
+Decision Tree,7,1,12
+Decision Tree,7,2,34
+Decision Tree,7,3,15
+Decision Tree,7,4,8
+Decision Tree,7,5,3
+Decision Tree,7,6,0
+Decision Tree,7,7,915
+Decision Tree,7,8,13
+Decision Tree,7,9,26
+Decision Tree,8,0,14
+Decision Tree,8,1,15
+Decision Tree,8,2,21
+Decision Tree,8,3,31
+Decision Tree,8,4,21
+Decision Tree,8,5,22
+Decision Tree,8,6,21
+Decision Tree,8,7,10
+Decision Tree,8,8,781
+Decision Tree,8,9,38
+Decision Tree,9,0,6
+Decision Tree,9,1,8
+Decision Tree,9,2,5
+Decision Tree,9,3,14
+Decision Tree,9,4,40
+Decision Tree,9,5,16
+Decision Tree,9,6,7
+Decision Tree,9,7,18
+Decision Tree,9,8,21
+Decision Tree,9,9,874
+Random Forest,0,0,969
+Random Forest,0,1,0
+Random Forest,0,2,0
+Random Forest,0,3,0
+Random Forest,0,4,0
+Random Forest,0,5,2
+Random Forest,0,6,3
+Random Forest,0,7,1
+Random Forest,0,8,4
+Random Forest,0,9,1
+Random Forest,1,0,0
+Random Forest,1,1,1124
+Random Forest,1,2,3
+Random Forest,1,3,3
+Random Forest,1,4,0
+Random Forest,1,5,1
+Random Forest,1,6,2
+Random Forest,1,7,1
+Random Forest,1,8,1
+Random Forest,1,9,0
+Random Forest,2,0,6
+Random Forest,2,1,0
+Random Forest,2,2,1001
+Random Forest,2,3,4
+Random Forest,2,4,2
+Random Forest,2,5,0
+Random Forest,2,6,4
+Random Forest,2,7,9
+Random Forest,2,8,6
+Random Forest,2,9,0
+Random Forest,3,0,0
+Random Forest,3,1,0
+Random Forest,3,2,8
+Random Forest,3,3,974
+Random Forest,3,4,0
+Random Forest,3,5,8
+Random Forest,3,6,0
+Random Forest,3,7,9
+Random Forest,3,8,9
+Random Forest,3,9,2
+Random Forest,4,0,1
+Random Forest,4,1,0
+Random Forest,4,2,1
+Random Forest,4,3,0
+Random Forest,4,4,959
+Random Forest,4,5,0
+Random Forest,4,6,4
+Random Forest,4,7,0
+Random Forest,4,8,4
+Random Forest,4,9,13
+Random Forest,5,0,4
+Random Forest,5,1,0
+Random Forest,5,2,0
+Random Forest,5,3,12
+Random Forest,5,4,3
+Random Forest,5,5,858
+Random Forest,5,6,6
+Random Forest,5,7,2
+Random Forest,5,8,5
+Random Forest,5,9,2
+Random Forest,6,0,8
+Random Forest,6,1,3
+Random Forest,6,2,1
+Random Forest,6,3,0
+Random Forest,6,4,2
+Random Forest,6,5,3
+Random Forest,6,6,937
+Random Forest,6,7,0
+Random Forest,6,8,4
+Random Forest,6,9,0
+Random Forest,7,0,1
+Random Forest,7,1,3
+Random Forest,7,2,18
+Random Forest,7,3,1
+Random Forest,7,4,1
+Random Forest,7,5,0
+Random Forest,7,6,0
+Random Forest,7,7,988
+Random Forest,7,8,3
+Random Forest,7,9,13
+Random Forest,8,0,4
+Random Forest,8,1,0
+Random Forest,8,2,6
+Random Forest,8,3,6
+Random Forest,8,4,5
+Random Forest,8,5,2
+Random Forest,8,6,5
+Random Forest,8,7,6
+Random Forest,8,8,929
+Random Forest,8,9,11
+Random Forest,9,0,5
+Random Forest,9,1,6
+Random Forest,9,2,2
+Random Forest,9,3,13
+Random Forest,9,4,13
+Random Forest,9,5,2
+Random Forest,9,6,1
+Random Forest,9,7,4
+Random Forest,9,8,4
+Random Forest,9,9,959
+Extra Trees,0,0,970
+Extra Trees,0,1,0
+Extra Trees,0,2,1
+Extra Trees,0,3,0
+Extra Trees,0,4,0
+Extra Trees,0,5,2
+Extra Trees,0,6,3
+Extra Trees,0,7,1
+Extra Trees,0,8,3
+Extra Trees,0,9,0
+Extra Trees,1,0,0
+Extra Trees,1,1,1123
+Extra Trees,1,2,3
+Extra Trees,1,3,3
+Extra Trees,1,4,0
+Extra Trees,1,5,1
+Extra Trees,1,6,3
+Extra Trees,1,7,0
+Extra Trees,1,8,1
+Extra Trees,1,9,1
+Extra Trees,2,0,6
+Extra Trees,2,1,0
+Extra Trees,2,2,995
+Extra Trees,2,3,7
+Extra Trees,2,4,3
+Extra Trees,2,5,0
+Extra Trees,2,6,4
+Extra Trees,2,7,10
+Extra Trees,2,8,7
+Extra Trees,2,9,0
+Extra Trees,3,0,0
+Extra Trees,3,1,0
+Extra Trees,3,2,7
+Extra Trees,3,3,975
+Extra Trees,3,4,0
+Extra Trees,3,5,8
+Extra Trees,3,6,0
+Extra Trees,3,7,10
+Extra Trees,3,8,7
+Extra Trees,3,9,3
+Extra Trees,4,0,1
+Extra Trees,4,1,0
+Extra Trees,4,2,2
+Extra Trees,4,3,0
+Extra Trees,4,4,957
+Extra Trees,4,5,0
+Extra Trees,4,6,4
+Extra Trees,4,7,0
+Extra Trees,4,8,2
+Extra Trees,4,9,16
+Extra Trees,5,0,3
+Extra Trees,5,1,0
+Extra Trees,5,2,0
+Extra Trees,5,3,11
+Extra Trees,5,4,2
+Extra Trees,5,5,863
+Extra Trees,5,6,6
+Extra Trees,5,7,1
+Extra Trees,5,8,4
+Extra Trees,5,9,2
+Extra Trees,6,0,8
+Extra Trees,6,1,3
+Extra Trees,6,2,1
+Extra Trees,6,3,0
+Extra Trees,6,4,3
+Extra Trees,6,5,2
+Extra Trees,6,6,940
+Extra Trees,6,7,0
+Extra Trees,6,8,1
+Extra Trees,6,9,0
+Extra Trees,7,0,1
+Extra Trees,7,1,3
+Extra Trees,7,2,18
+Extra Trees,7,3,2
+Extra Trees,7,4,1
+Extra Trees,7,5,0
+Extra Trees,7,6,0
+Extra Trees,7,7,990
+Extra Trees,7,8,1
+Extra Trees,7,9,12
+Extra Trees,8,0,4
+Extra Trees,8,1,0
+Extra Trees,8,2,3
+Extra Trees,8,3,5
+Extra Trees,8,4,5
+Extra Trees,8,5,6
+Extra Trees,8,6,1
+Extra Trees,8,7,4
+Extra Trees,8,8,939
+Extra Trees,8,9,7
+Extra Trees,9,0,5
+Extra Trees,9,1,6
+Extra Trees,9,2,1
+Extra Trees,9,3,9
+Extra Trees,9,4,12
+Extra Trees,9,5,2
+Extra Trees,9,6,1
+Extra Trees,9,7,3
+Extra Trees,9,8,5
+Extra Trees,9,9,965
+Gradient Boosting,0,0,967
+Gradient Boosting,0,1,0
+Gradient Boosting,0,2,1
+Gradient Boosting,0,3,1
+Gradient Boosting,0,4,0
+Gradient Boosting,0,5,1
+Gradient Boosting,0,6,6
+Gradient Boosting,0,7,1
+Gradient Boosting,0,8,3
+Gradient Boosting,0,9,0
+Gradient Boosting,1,0,0
+Gradient Boosting,1,1,1124
+Gradient Boosting,1,2,2
+Gradient Boosting,1,3,3
+Gradient Boosting,1,4,0
+Gradient Boosting,1,5,1
+Gradient Boosting,1,6,2
+Gradient Boosting,1,7,0
+Gradient Boosting,1,8,2
+Gradient Boosting,1,9,1
+Gradient Boosting,2,0,4
+Gradient Boosting,2,1,0
+Gradient Boosting,2,2,1000
+Gradient Boosting,2,3,5
+Gradient Boosting,2,4,5
+Gradient Boosting,2,5,0
+Gradient Boosting,2,6,4
+Gradient Boosting,2,7,6
+Gradient Boosting,2,8,8
+Gradient Boosting,2,9,0
+Gradient Boosting,3,0,1
+Gradient Boosting,3,1,0
+Gradient Boosting,3,2,4
+Gradient Boosting,3,3,974
+Gradient Boosting,3,4,1
+Gradient Boosting,3,5,6
+Gradient Boosting,3,6,0
+Gradient Boosting,3,7,6
+Gradient Boosting,3,8,13
+Gradient Boosting,3,9,5
+Gradient Boosting,4,0,1
+Gradient Boosting,4,1,0
+Gradient Boosting,4,2,4
+Gradient Boosting,4,3,0
+Gradient Boosting,4,4,951
+Gradient Boosting,4,5,0
+Gradient Boosting,4,6,4
+Gradient Boosting,4,7,4
+Gradient Boosting,4,8,2
+Gradient Boosting,4,9,16
+Gradient Boosting,5,0,3
+Gradient Boosting,5,1,0
+Gradient Boosting,5,2,2
+Gradient Boosting,5,3,11
+Gradient Boosting,5,4,1
+Gradient Boosting,5,5,866
+Gradient Boosting,5,6,4
+Gradient Boosting,5,7,1
+Gradient Boosting,5,8,3
+Gradient Boosting,5,9,1
+Gradient Boosting,6,0,8
+Gradient Boosting,6,1,2
+Gradient Boosting,6,2,1
+Gradient Boosting,6,3,0
+Gradient Boosting,6,4,4
+Gradient Boosting,6,5,7
+Gradient Boosting,6,6,932
+Gradient Boosting,6,7,0
+Gradient Boosting,6,8,3
+Gradient Boosting,6,9,1
+Gradient Boosting,7,0,1
+Gradient Boosting,7,1,3
+Gradient Boosting,7,2,13
+Gradient Boosting,7,3,2
+Gradient Boosting,7,4,5
+Gradient Boosting,7,5,0
+Gradient Boosting,7,6,0
+Gradient Boosting,7,7,982
+Gradient Boosting,7,8,4
+Gradient Boosting,7,9,18
+Gradient Boosting,8,0,2
+Gradient Boosting,8,1,0
+Gradient Boosting,8,2,6
+Gradient Boosting,8,3,14
+Gradient Boosting,8,4,4
+Gradient Boosting,8,5,5
+Gradient Boosting,8,6,3
+Gradient Boosting,8,7,5
+Gradient Boosting,8,8,933
+Gradient Boosting,8,9,2
+Gradient Boosting,9,0,5
+Gradient Boosting,9,1,3
+Gradient Boosting,9,2,1
+Gradient Boosting,9,3,6
+Gradient Boosting,9,4,10
+Gradient Boosting,9,5,3
+Gradient Boosting,9,6,1
+Gradient Boosting,9,7,5
+Gradient Boosting,9,8,8
+Gradient Boosting,9,9,967
+Autoencoder + classifier,0,0,949
+Autoencoder + classifier,0,1,1
+Autoencoder + classifier,0,2,0
+Autoencoder + classifier,0,3,5
+Autoencoder + classifier,0,4,0
+Autoencoder + classifier,0,5,11
+Autoencoder + classifier,0,6,6
+Autoencoder + classifier,0,7,4
+Autoencoder + classifier,0,8,4
+Autoencoder + classifier,0,9,0
+Autoencoder + classifier,1,0,0
+Autoencoder + classifier,1,1,1099
+Autoencoder + classifier,1,2,3
+Autoencoder + classifier,1,3,2
+Autoencoder + classifier,1,4,1
+Autoencoder + classifier,1,5,1
+Autoencoder + classifier,1,6,5
+Autoencoder + classifier,1,7,1
+Autoencoder + classifier,1,8,23
+Autoencoder + classifier,1,9,0
+Autoencoder + classifier,2,0,12
+Autoencoder + classifier,2,1,20
+Autoencoder + classifier,2,2,880
+Autoencoder + classifier,2,3,22
+Autoencoder + classifier,2,4,20
+Autoencoder + classifier,2,5,4
+Autoencoder + classifier,2,6,12
+Autoencoder + classifier,2,7,16
+Autoencoder + classifier,2,8,42
+Autoencoder + classifier,2,9,4
+Autoencoder + classifier,3,0,5
+Autoencoder + classifier,3,1,0
+Autoencoder + classifier,3,2,24
+Autoencoder + classifier,3,3,895
+Autoencoder + classifier,3,4,1
+Autoencoder + classifier,3,5,33
+Autoencoder + classifier,3,6,1
+Autoencoder + classifier,3,7,17
+Autoencoder + classifier,3,8,25
+Autoencoder + classifier,3,9,9
+Autoencoder + classifier,4,0,1
+Autoencoder + classifier,4,1,3
+Autoencoder + classifier,4,2,5
+Autoencoder + classifier,4,3,0
+Autoencoder + classifier,4,4,896
+Autoencoder + classifier,4,5,4
+Autoencoder + classifier,4,6,16
+Autoencoder + classifier,4,7,6
+Autoencoder + classifier,4,8,6
+Autoencoder + classifier,4,9,45
+Autoencoder + classifier,5,0,12
+Autoencoder + classifier,5,1,2
+Autoencoder + classifier,5,2,7
+Autoencoder + classifier,5,3,50
+Autoencoder + classifier,5,4,15
+Autoencoder + classifier,5,5,739
+Autoencoder + classifier,5,6,19
+Autoencoder + classifier,5,7,12
+Autoencoder + classifier,5,8,31
+Autoencoder + classifier,5,9,5
+Autoencoder + classifier,6,0,15
+Autoencoder + classifier,6,1,3
+Autoencoder + classifier,6,2,12
+Autoencoder + classifier,6,3,1
+Autoencoder + classifier,6,4,13
+Autoencoder + classifier,6,5,22
+Autoencoder + classifier,6,6,887
+Autoencoder + classifier,6,7,2
+Autoencoder + classifier,6,8,3
+Autoencoder + classifier,6,9,0
+Autoencoder + classifier,7,0,2
+Autoencoder + classifier,7,1,7
+Autoencoder + classifier,7,2,27
+Autoencoder + classifier,7,3,7
+Autoencoder + classifier,7,4,16
+Autoencoder + classifier,7,5,0
+Autoencoder + classifier,7,6,1
+Autoencoder + classifier,7,7,926
+Autoencoder + classifier,7,8,2
+Autoencoder + classifier,7,9,40
+Autoencoder + classifier,8,0,8
+Autoencoder + classifier,8,1,8
+Autoencoder + classifier,8,2,7
+Autoencoder + classifier,8,3,34
+Autoencoder + classifier,8,4,12
+Autoencoder + classifier,8,5,35
+Autoencoder + classifier,8,6,12
+Autoencoder + classifier,8,7,5
+Autoencoder + classifier,8,8,839
+Autoencoder + classifier,8,9,14
+Autoencoder + classifier,9,0,9
+Autoencoder + classifier,9,1,7
+Autoencoder + classifier,9,2,7
+Autoencoder + classifier,9,3,9
+Autoencoder + classifier,9,4,49
+Autoencoder + classifier,9,5,14
+Autoencoder + classifier,9,6,0
+Autoencoder + classifier,9,7,34
+Autoencoder + classifier,9,8,10
+Autoencoder + classifier,9,9,870
+MLP (PyTorch),0,0,972
+MLP (PyTorch),0,1,0
+MLP (PyTorch),0,2,1
+MLP (PyTorch),0,3,1
+MLP (PyTorch),0,4,0
+MLP (PyTorch),0,5,1
+MLP (PyTorch),0,6,1
+MLP (PyTorch),0,7,1
+MLP (PyTorch),0,8,2
+MLP (PyTorch),0,9,1
+MLP (PyTorch),1,0,0
+MLP (PyTorch),1,1,1124
+MLP (PyTorch),1,2,3
+MLP (PyTorch),1,3,1
+MLP (PyTorch),1,4,0
+MLP (PyTorch),1,5,0
+MLP (PyTorch),1,6,1
+MLP (PyTorch),1,7,2
+MLP (PyTorch),1,8,4
+MLP (PyTorch),1,9,0
+MLP (PyTorch),2,0,2
+MLP (PyTorch),2,1,1
+MLP (PyTorch),2,2,1007
+MLP (PyTorch),2,3,6
+MLP (PyTorch),2,4,2
+MLP (PyTorch),2,5,0
+MLP (PyTorch),2,6,2
+MLP (PyTorch),2,7,5
+MLP (PyTorch),2,8,7
+MLP (PyTorch),2,9,0
+MLP (PyTorch),3,0,0
+MLP (PyTorch),3,1,0
+MLP (PyTorch),3,2,1
+MLP (PyTorch),3,3,996
+MLP (PyTorch),3,4,0
+MLP (PyTorch),3,5,5
+MLP (PyTorch),3,6,0
+MLP (PyTorch),3,7,3
+MLP (PyTorch),3,8,5
+MLP (PyTorch),3,9,0
+MLP (PyTorch),4,0,0
+MLP (PyTorch),4,1,0
+MLP (PyTorch),4,2,4
+MLP (PyTorch),4,3,0
+MLP (PyTorch),4,4,960
+MLP (PyTorch),4,5,0
+MLP (PyTorch),4,6,3
+MLP (PyTorch),4,7,4
+MLP (PyTorch),4,8,2
+MLP (PyTorch),4,9,9
+MLP (PyTorch),5,0,1
+MLP (PyTorch),5,1,1
+MLP (PyTorch),5,2,0
+MLP (PyTorch),5,3,9
+MLP (PyTorch),5,4,1
+MLP (PyTorch),5,5,873
+MLP (PyTorch),5,6,4
+MLP (PyTorch),5,7,0
+MLP (PyTorch),5,8,2
+MLP (PyTorch),5,9,1
+MLP (PyTorch),6,0,7
+MLP (PyTorch),6,1,3
+MLP (PyTorch),6,2,2
+MLP (PyTorch),6,3,1
+MLP (PyTorch),6,4,2
+MLP (PyTorch),6,5,6
+MLP (PyTorch),6,6,932
+MLP (PyTorch),6,7,0
+MLP (PyTorch),6,8,5
+MLP (PyTorch),6,9,0
+MLP (PyTorch),7,0,2
+MLP (PyTorch),7,1,5
+MLP (PyTorch),7,2,10
+MLP (PyTorch),7,3,4
+MLP (PyTorch),7,4,0
+MLP (PyTorch),7,5,0
+MLP (PyTorch),7,6,0
+MLP (PyTorch),7,7,1000
+MLP (PyTorch),7,8,1
+MLP (PyTorch),7,9,6
+MLP (PyTorch),8,0,5
+MLP (PyTorch),8,1,1
+MLP (PyTorch),8,2,2
+MLP (PyTorch),8,3,5
+MLP (PyTorch),8,4,4
+MLP (PyTorch),8,5,6
+MLP (PyTorch),8,6,1
+MLP (PyTorch),8,7,3
+MLP (PyTorch),8,8,944
+MLP (PyTorch),8,9,3
+MLP (PyTorch),9,0,1
+MLP (PyTorch),9,1,4
+MLP (PyTorch),9,2,0
+MLP (PyTorch),9,3,7
+MLP (PyTorch),9,4,9
+MLP (PyTorch),9,5,2
+MLP (PyTorch),9,6,1
+MLP (PyTorch),9,7,5
+MLP (PyTorch),9,8,2
+MLP (PyTorch),9,9,978
+RNN: LSTM,0,0,976
+RNN: LSTM,0,1,0
+RNN: LSTM,0,2,0
+RNN: LSTM,0,3,1
+RNN: LSTM,0,4,0
+RNN: LSTM,0,5,0
+RNN: LSTM,0,6,2
+RNN: LSTM,0,7,1
+RNN: LSTM,0,8,0
+RNN: LSTM,0,9,0
+RNN: LSTM,1,0,0
+RNN: LSTM,1,1,1129
+RNN: LSTM,1,2,1
+RNN: LSTM,1,3,3
+RNN: LSTM,1,4,0
+RNN: LSTM,1,5,0
+RNN: LSTM,1,6,1
+RNN: LSTM,1,7,1
+RNN: LSTM,1,8,0
+RNN: LSTM,1,9,0
+RNN: LSTM,2,0,1
+RNN: LSTM,2,1,2
+RNN: LSTM,2,2,1017
+RNN: LSTM,2,3,6
+RNN: LSTM,2,4,1
+RNN: LSTM,2,5,0
+RNN: LSTM,2,6,1
+RNN: LSTM,2,7,2
+RNN: LSTM,2,8,1
+RNN: LSTM,2,9,1
+RNN: LSTM,3,0,0
+RNN: LSTM,3,1,0
+RNN: LSTM,3,2,1
+RNN: LSTM,3,3,1003
+RNN: LSTM,3,4,0
+RNN: LSTM,3,5,4
+RNN: LSTM,3,6,0
+RNN: LSTM,3,7,0
+RNN: LSTM,3,8,1
+RNN: LSTM,3,9,1
+RNN: LSTM,4,0,0
+RNN: LSTM,4,1,0
+RNN: LSTM,4,2,1
+RNN: LSTM,4,3,0
+RNN: LSTM,4,4,956
+RNN: LSTM,4,5,0
+RNN: LSTM,4,6,3
+RNN: LSTM,4,7,3
+RNN: LSTM,4,8,2
+RNN: LSTM,4,9,17
+RNN: LSTM,5,0,3
+RNN: LSTM,5,1,0
+RNN: LSTM,5,2,1
+RNN: LSTM,5,3,7
+RNN: LSTM,5,4,0
+RNN: LSTM,5,5,878
+RNN: LSTM,5,6,1
+RNN: LSTM,5,7,0
+RNN: LSTM,5,8,1
+RNN: LSTM,5,9,1
+RNN: LSTM,6,0,14
+RNN: LSTM,6,1,3
+RNN: LSTM,6,2,0
+RNN: LSTM,6,3,0
+RNN: LSTM,6,4,10
+RNN: LSTM,6,5,7
+RNN: LSTM,6,6,922
+RNN: LSTM,6,7,0
+RNN: LSTM,6,8,2
+RNN: LSTM,6,9,0
+RNN: LSTM,7,0,0
+RNN: LSTM,7,1,2
+RNN: LSTM,7,2,6
+RNN: LSTM,7,3,2
+RNN: LSTM,7,4,0
+RNN: LSTM,7,5,0
+RNN: LSTM,7,6,0
+RNN: LSTM,7,7,1015
+RNN: LSTM,7,8,0
+RNN: LSTM,7,9,3
+RNN: LSTM,8,0,1
+RNN: LSTM,8,1,0
+RNN: LSTM,8,2,2
+RNN: LSTM,8,3,2
+RNN: LSTM,8,4,1
+RNN: LSTM,8,5,7
+RNN: LSTM,8,6,0
+RNN: LSTM,8,7,7
+RNN: LSTM,8,8,951
+RNN: LSTM,8,9,3
+RNN: LSTM,9,0,1
+RNN: LSTM,9,1,1
+RNN: LSTM,9,2,0
+RNN: LSTM,9,3,1
+RNN: LSTM,9,4,5
+RNN: LSTM,9,5,5
+RNN: LSTM,9,6,0
+RNN: LSTM,9,7,3
+RNN: LSTM,9,8,1
+RNN: LSTM,9,9,992
+RNN: GRU,0,0,976
+RNN: GRU,0,1,0
+RNN: GRU,0,2,1
+RNN: GRU,0,3,1
+RNN: GRU,0,4,0
+RNN: GRU,0,5,0
+RNN: GRU,0,6,0
+RNN: GRU,0,7,1
+RNN: GRU,0,8,1
+RNN: GRU,0,9,0
+RNN: GRU,1,0,0
+RNN: GRU,1,1,1123
+RNN: GRU,1,2,2
+RNN: GRU,1,3,2
+RNN: GRU,1,4,0
+RNN: GRU,1,5,2
+RNN: GRU,1,6,2
+RNN: GRU,1,7,1
+RNN: GRU,1,8,3
+RNN: GRU,1,9,0
+RNN: GRU,2,0,1
+RNN: GRU,2,1,2
+RNN: GRU,2,2,1022
+RNN: GRU,2,3,1
+RNN: GRU,2,4,1
+RNN: GRU,2,5,0
+RNN: GRU,2,6,0
+RNN: GRU,2,7,3
+RNN: GRU,2,8,1
+RNN: GRU,2,9,1
+RNN: GRU,3,0,0
+RNN: GRU,3,1,0
+RNN: GRU,3,2,2
+RNN: GRU,3,3,1005
+RNN: GRU,3,4,0
+RNN: GRU,3,5,0
+RNN: GRU,3,6,0
+RNN: GRU,3,7,0
+RNN: GRU,3,8,0
+RNN: GRU,3,9,3
+RNN: GRU,4,0,0
+RNN: GRU,4,1,0
+RNN: GRU,4,2,0
+RNN: GRU,4,3,0
+RNN: GRU,4,4,957
+RNN: GRU,4,5,0
+RNN: GRU,4,6,4
+RNN: GRU,4,7,3
+RNN: GRU,4,8,1
+RNN: GRU,4,9,17
+RNN: GRU,5,0,0
+RNN: GRU,5,1,0
+RNN: GRU,5,2,0
+RNN: GRU,5,3,7
+RNN: GRU,5,4,0
+RNN: GRU,5,5,882
+RNN: GRU,5,6,1
+RNN: GRU,5,7,1
+RNN: GRU,5,8,0
+RNN: GRU,5,9,1
+RNN: GRU,6,0,4
+RNN: GRU,6,1,1
+RNN: GRU,6,2,2
+RNN: GRU,6,3,0
+RNN: GRU,6,4,0
+RNN: GRU,6,5,8
+RNN: GRU,6,6,941
+RNN: GRU,6,7,0
+RNN: GRU,6,8,2
+RNN: GRU,6,9,0
+RNN: GRU,7,0,0
+RNN: GRU,7,1,2
+RNN: GRU,7,2,5
+RNN: GRU,7,3,1
+RNN: GRU,7,4,1
+RNN: GRU,7,5,0
+RNN: GRU,7,6,0
+RNN: GRU,7,7,1016
+RNN: GRU,7,8,0
+RNN: GRU,7,9,3
+RNN: GRU,8,0,2
+RNN: GRU,8,1,0
+RNN: GRU,8,2,4
+RNN: GRU,8,3,3
+RNN: GRU,8,4,1
+RNN: GRU,8,5,6
+RNN: GRU,8,6,0
+RNN: GRU,8,7,2
+RNN: GRU,8,8,950
+RNN: GRU,8,9,6
+RNN: GRU,9,0,0
+RNN: GRU,9,1,0
+RNN: GRU,9,2,0
+RNN: GRU,9,3,1
+RNN: GRU,9,4,2
+RNN: GRU,9,5,5
+RNN: GRU,9,6,0
+RNN: GRU,9,7,5
+RNN: GRU,9,8,1
+RNN: GRU,9,9,995
+CNN (PyTorch),0,0,976
+CNN (PyTorch),0,1,0
+CNN (PyTorch),0,2,0
+CNN (PyTorch),0,3,0
+CNN (PyTorch),0,4,0
+CNN (PyTorch),0,5,0
+CNN (PyTorch),0,6,0
+CNN (PyTorch),0,7,1
+CNN (PyTorch),0,8,3
+CNN (PyTorch),0,9,0
+CNN (PyTorch),1,0,0
+CNN (PyTorch),1,1,1131
+CNN (PyTorch),1,2,1
+CNN (PyTorch),1,3,0
+CNN (PyTorch),1,4,0
+CNN (PyTorch),1,5,0
+CNN (PyTorch),1,6,1
+CNN (PyTorch),1,7,1
+CNN (PyTorch),1,8,1
+CNN (PyTorch),1,9,0
+CNN (PyTorch),2,0,2
+CNN (PyTorch),2,1,2
+CNN (PyTorch),2,2,1022
+CNN (PyTorch),2,3,3
+CNN (PyTorch),2,4,1
+CNN (PyTorch),2,5,0
+CNN (PyTorch),2,6,0
+CNN (PyTorch),2,7,1
+CNN (PyTorch),2,8,1
+CNN (PyTorch),2,9,0
+CNN (PyTorch),3,0,0
+CNN (PyTorch),3,1,0
+CNN (PyTorch),3,2,1
+CNN (PyTorch),3,3,1005
+CNN (PyTorch),3,4,0
+CNN (PyTorch),3,5,2
+CNN (PyTorch),3,6,0
+CNN (PyTorch),3,7,2
+CNN (PyTorch),3,8,0
+CNN (PyTorch),3,9,0
+CNN (PyTorch),4,0,0
+CNN (PyTorch),4,1,0
+CNN (PyTorch),4,2,0
+CNN (PyTorch),4,3,0
+CNN (PyTorch),4,4,976
+CNN (PyTorch),4,5,0
+CNN (PyTorch),4,6,3
+CNN (PyTorch),4,7,1
+CNN (PyTorch),4,8,1
+CNN (PyTorch),4,9,1
+CNN (PyTorch),5,0,1
+CNN (PyTorch),5,1,0
+CNN (PyTorch),5,2,0
+CNN (PyTorch),5,3,8
+CNN (PyTorch),5,4,0
+CNN (PyTorch),5,5,879
+CNN (PyTorch),5,6,1
+CNN (PyTorch),5,7,1
+CNN (PyTorch),5,8,1
+CNN (PyTorch),5,9,1
+CNN (PyTorch),6,0,6
+CNN (PyTorch),6,1,2
+CNN (PyTorch),6,2,1
+CNN (PyTorch),6,3,0
+CNN (PyTorch),6,4,1
+CNN (PyTorch),6,5,5
+CNN (PyTorch),6,6,940
+CNN (PyTorch),6,7,0
+CNN (PyTorch),6,8,3
+CNN (PyTorch),6,9,0
+CNN (PyTorch),7,0,0
+CNN (PyTorch),7,1,1
+CNN (PyTorch),7,2,7
+CNN (PyTorch),7,3,1
+CNN (PyTorch),7,4,0
+CNN (PyTorch),7,5,0
+CNN (PyTorch),7,6,0
+CNN (PyTorch),7,7,1017
+CNN (PyTorch),7,8,1
+CNN (PyTorch),7,9,1
+CNN (PyTorch),8,0,2
+CNN (PyTorch),8,1,0
+CNN (PyTorch),8,2,2
+CNN (PyTorch),8,3,1
+CNN (PyTorch),8,4,0
+CNN (PyTorch),8,5,2
+CNN (PyTorch),8,6,0
+CNN (PyTorch),8,7,1
+CNN (PyTorch),8,8,965
+CNN (PyTorch),8,9,1
+CNN (PyTorch),9,0,1
+CNN (PyTorch),9,1,0
+CNN (PyTorch),9,2,0
+CNN (PyTorch),9,3,1
+CNN (PyTorch),9,4,10
+CNN (PyTorch),9,5,3
+CNN (PyTorch),9,6,0
+CNN (PyTorch),9,7,6
+CNN (PyTorch),9,8,2
+CNN (PyTorch),9,9,986
+CNN + augmentation,0,0,979
+CNN + augmentation,0,1,0
+CNN + augmentation,0,2,0
+CNN + augmentation,0,3,0
+CNN + augmentation,0,4,0
+CNN + augmentation,0,5,0
+CNN + augmentation,0,6,0
+CNN + augmentation,0,7,1
+CNN + augmentation,0,8,0
+CNN + augmentation,0,9,0
+CNN + augmentation,1,0,0
+CNN + augmentation,1,1,1130
+CNN + augmentation,1,2,0
+CNN + augmentation,1,3,0
+CNN + augmentation,1,4,1
+CNN + augmentation,1,5,0
+CNN + augmentation,1,6,2
+CNN + augmentation,1,7,1
+CNN + augmentation,1,8,1
+CNN + augmentation,1,9,0
+CNN + augmentation,2,0,1
+CNN + augmentation,2,1,0
+CNN + augmentation,2,2,1025
+CNN + augmentation,2,3,1
+CNN + augmentation,2,4,1
+CNN + augmentation,2,5,0
+CNN + augmentation,2,6,0
+CNN + augmentation,2,7,2
+CNN + augmentation,2,8,2
+CNN + augmentation,2,9,0
+CNN + augmentation,3,0,0
+CNN + augmentation,3,1,0
+CNN + augmentation,3,2,0
+CNN + augmentation,3,3,1008
+CNN + augmentation,3,4,0
+CNN + augmentation,3,5,0
+CNN + augmentation,3,6,0
+CNN + augmentation,3,7,1
+CNN + augmentation,3,8,1
+CNN + augmentation,3,9,0
+CNN + augmentation,4,0,0
+CNN + augmentation,4,1,0
+CNN + augmentation,4,2,0
+CNN + augmentation,4,3,0
+CNN + augmentation,4,4,980
+CNN + augmentation,4,5,0
+CNN + augmentation,4,6,0
+CNN + augmentation,4,7,0
+CNN + augmentation,4,8,0
+CNN + augmentation,4,9,2
+CNN + augmentation,5,0,1
+CNN + augmentation,5,1,0
+CNN + augmentation,5,2,0
+CNN + augmentation,5,3,5
+CNN + augmentation,5,4,0
+CNN + augmentation,5,5,882
+CNN + augmentation,5,6,2
+CNN + augmentation,5,7,0
+CNN + augmentation,5,8,1
+CNN + augmentation,5,9,1
+CNN + augmentation,6,0,2
+CNN + augmentation,6,1,1
+CNN + augmentation,6,2,1
+CNN + augmentation,6,3,0
+CNN + augmentation,6,4,1
+CNN + augmentation,6,5,0
+CNN + augmentation,6,6,952
+CNN + augmentation,6,7,0
+CNN + augmentation,6,8,1
+CNN + augmentation,6,9,0
+CNN + augmentation,7,0,0
+CNN + augmentation,7,1,2
+CNN + augmentation,7,2,3
+CNN + augmentation,7,3,0
+CNN + augmentation,7,4,0
+CNN + augmentation,7,5,0
+CNN + augmentation,7,6,0
+CNN + augmentation,7,7,1018
+CNN + augmentation,7,8,1
+CNN + augmentation,7,9,4
+CNN + augmentation,8,0,0
+CNN + augmentation,8,1,0
+CNN + augmentation,8,2,2
+CNN + augmentation,8,3,0
+CNN + augmentation,8,4,0
+CNN + augmentation,8,5,1
+CNN + augmentation,8,6,0
+CNN + augmentation,8,7,1
+CNN + augmentation,8,8,969
+CNN + augmentation,8,9,1
+CNN + augmentation,9,0,0
+CNN + augmentation,9,1,0
+CNN + augmentation,9,2,0
+CNN + augmentation,9,3,0
+CNN + augmentation,9,4,7
+CNN + augmentation,9,5,0
+CNN + augmentation,9,6,0
+CNN + augmentation,9,7,2
+CNN + augmentation,9,8,1
+CNN + augmentation,9,9,999
+CNN + noise training,0,0,976
+CNN + noise training,0,1,0
+CNN + noise training,0,2,0
+CNN + noise training,0,3,0
+CNN + noise training,0,4,0
+CNN + noise training,0,5,0
+CNN + noise training,0,6,0
+CNN + noise training,0,7,2
+CNN + noise training,0,8,1
+CNN + noise training,0,9,1
+CNN + noise training,1,0,0
+CNN + noise training,1,1,1127
+CNN + noise training,1,2,0
+CNN + noise training,1,3,1
+CNN + noise training,1,4,0
+CNN + noise training,1,5,0
+CNN + noise training,1,6,3
+CNN + noise training,1,7,2
+CNN + noise training,1,8,2
+CNN + noise training,1,9,0
+CNN + noise training,2,0,0
+CNN + noise training,2,1,0
+CNN + noise training,2,2,1021
+CNN + noise training,2,3,2
+CNN + noise training,2,4,1
+CNN + noise training,2,5,0
+CNN + noise training,2,6,0
+CNN + noise training,2,7,7
+CNN + noise training,2,8,1
+CNN + noise training,2,9,0
+CNN + noise training,3,0,0
+CNN + noise training,3,1,0
+CNN + noise training,3,2,0
+CNN + noise training,3,3,999
+CNN + noise training,3,4,0
+CNN + noise training,3,5,9
+CNN + noise training,3,6,0
+CNN + noise training,3,7,0
+CNN + noise training,3,8,1
+CNN + noise training,3,9,1
+CNN + noise training,4,0,0
+CNN + noise training,4,1,0
+CNN + noise training,4,2,0
+CNN + noise training,4,3,0
+CNN + noise training,4,4,973
+CNN + noise training,4,5,0
+CNN + noise training,4,6,3
+CNN + noise training,4,7,0
+CNN + noise training,4,8,1
+CNN + noise training,4,9,5
+CNN + noise training,5,0,1
+CNN + noise training,5,1,0
+CNN + noise training,5,2,0
+CNN + noise training,5,3,3
+CNN + noise training,5,4,0
+CNN + noise training,5,5,887
+CNN + noise training,5,6,1
+CNN + noise training,5,7,0
+CNN + noise training,5,8,0
+CNN + noise training,5,9,0
+CNN + noise training,6,0,3
+CNN + noise training,6,1,2
+CNN + noise training,6,2,0
+CNN + noise training,6,3,0
+CNN + noise training,6,4,1
+CNN + noise training,6,5,1
+CNN + noise training,6,6,949
+CNN + noise training,6,7,0
+CNN + noise training,6,8,2
+CNN + noise training,6,9,0
+CNN + noise training,7,0,0
+CNN + noise training,7,1,0
+CNN + noise training,7,2,2
+CNN + noise training,7,3,0
+CNN + noise training,7,4,0
+CNN + noise training,7,5,0
+CNN + noise training,7,6,0
+CNN + noise training,7,7,1024
+CNN + noise training,7,8,1
+CNN + noise training,7,9,1
+CNN + noise training,8,0,4
+CNN + noise training,8,1,0
+CNN + noise training,8,2,2
+CNN + noise training,8,3,1
+CNN + noise training,8,4,0
+CNN + noise training,8,5,3
+CNN + noise training,8,6,0
+CNN + noise training,8,7,2
+CNN + noise training,8,8,960
+CNN + noise training,8,9,2
+CNN + noise training,9,0,0
+CNN + noise training,9,1,0
+CNN + noise training,9,2,0
+CNN + noise training,9,3,0
+CNN + noise training,9,4,5
+CNN + noise training,9,5,4
+CNN + noise training,9,6,0
+CNN + noise training,9,7,5
+CNN + noise training,9,8,1
+CNN + noise training,9,9,994
+CNN ensemble (deeper),0,0,979
+CNN ensemble (deeper),0,1,0
+CNN ensemble (deeper),0,2,0
+CNN ensemble (deeper),0,3,0
+CNN ensemble (deeper),0,4,0
+CNN ensemble (deeper),0,5,0
+CNN ensemble (deeper),0,6,0
+CNN ensemble (deeper),0,7,1
+CNN ensemble (deeper),0,8,0
+CNN ensemble (deeper),0,9,0
+CNN ensemble (deeper),1,0,0
+CNN ensemble (deeper),1,1,1134
+CNN ensemble (deeper),1,2,0
+CNN ensemble (deeper),1,3,0
+CNN ensemble (deeper),1,4,0
+CNN ensemble (deeper),1,5,0
+CNN ensemble (deeper),1,6,0
+CNN ensemble (deeper),1,7,1
+CNN ensemble (deeper),1,8,0
+CNN ensemble (deeper),1,9,0
+CNN ensemble (deeper),2,0,0
+CNN ensemble (deeper),2,1,0
+CNN ensemble (deeper),2,2,1030
+CNN ensemble (deeper),2,3,0
+CNN ensemble (deeper),2,4,0
+CNN ensemble (deeper),2,5,0
+CNN ensemble (deeper),2,6,0
+CNN ensemble (deeper),2,7,2
+CNN ensemble (deeper),2,8,0
+CNN ensemble (deeper),2,9,0
+CNN ensemble (deeper),3,0,0
+CNN ensemble (deeper),3,1,0
+CNN ensemble (deeper),3,2,0
+CNN ensemble (deeper),3,3,1009
+CNN ensemble (deeper),3,4,0
+CNN ensemble (deeper),3,5,0
+CNN ensemble (deeper),3,6,0
+CNN ensemble (deeper),3,7,0
+CNN ensemble (deeper),3,8,1
+CNN ensemble (deeper),3,9,0
+CNN ensemble (deeper),4,0,0
+CNN ensemble (deeper),4,1,0
+CNN ensemble (deeper),4,2,0
+CNN ensemble (deeper),4,3,0
+CNN ensemble (deeper),4,4,979
+CNN ensemble (deeper),4,5,0
+CNN ensemble (deeper),4,6,0
+CNN ensemble (deeper),4,7,0
+CNN ensemble (deeper),4,8,0
+CNN ensemble (deeper),4,9,3
+CNN ensemble (deeper),5,0,0
+CNN ensemble (deeper),5,1,0
+CNN ensemble (deeper),5,2,0
+CNN ensemble (deeper),5,3,3
+CNN ensemble (deeper),5,4,0
+CNN ensemble (deeper),5,5,888
+CNN ensemble (deeper),5,6,1
+CNN ensemble (deeper),5,7,0
+CNN ensemble (deeper),5,8,0
+CNN ensemble (deeper),5,9,0
+CNN ensemble (deeper),6,0,1
+CNN ensemble (deeper),6,1,2
+CNN ensemble (deeper),6,2,1
+CNN ensemble (deeper),6,3,0
+CNN ensemble (deeper),6,4,1
+CNN ensemble (deeper),6,5,0
+CNN ensemble (deeper),6,6,952
+CNN ensemble (deeper),6,7,0
+CNN ensemble (deeper),6,8,1
+CNN ensemble (deeper),6,9,0
+CNN ensemble (deeper),7,0,0
+CNN ensemble (deeper),7,1,2
+CNN ensemble (deeper),7,2,1
+CNN ensemble (deeper),7,3,0
+CNN ensemble (deeper),7,4,0
+CNN ensemble (deeper),7,5,0
+CNN ensemble (deeper),7,6,0
+CNN ensemble (deeper),7,7,1025
+CNN ensemble (deeper),7,8,0
+CNN ensemble (deeper),7,9,0
+CNN ensemble (deeper),8,0,0
+CNN ensemble (deeper),8,1,0
+CNN ensemble (deeper),8,2,1
+CNN ensemble (deeper),8,3,2
+CNN ensemble (deeper),8,4,0
+CNN ensemble (deeper),8,5,0
+CNN ensemble (deeper),8,6,0
+CNN ensemble (deeper),8,7,0
+CNN ensemble (deeper),8,8,971
+CNN ensemble (deeper),8,9,0
+CNN ensemble (deeper),9,0,0
+CNN ensemble (deeper),9,1,0
+CNN ensemble (deeper),9,2,0
+CNN ensemble (deeper),9,3,0
+CNN ensemble (deeper),9,4,4
+CNN ensemble (deeper),9,5,0
+CNN ensemble (deeper),9,6,0
+CNN ensemble (deeper),9,7,2
+CNN ensemble (deeper),9,8,0
+CNN ensemble (deeper),9,9,1003

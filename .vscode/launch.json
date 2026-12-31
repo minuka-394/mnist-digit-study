@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Website",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app.py"
+      ],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Step 1 data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step1_data.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Step 2 preprocessing",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step2_preprocessing.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Step 3 supervised",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step3_supervised.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Step 4 supervised analysis",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step4_supervised_analysis.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Step 5 unsupervised",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step5_unsupervised.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Step 6 unsupervised analysis",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/step6_unsupervised_analysis.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Analysis chart data (ROC, curves)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analysis_data.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run everything",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

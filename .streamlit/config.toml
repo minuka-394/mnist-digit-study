@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#6d28d9"
+backgroundColor = "#fbfaff"
+secondaryBackgroundColor = "#f0ecfc"
+textColor = "#1e1b3a"
+baseRadius = "large"
+baseFontSize = 21
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap"
+chartCategoricalColors = ["#6d28d9","#0ea5e9","#f97316","#10b981","#e11d48","#eab308","#14b8a6","#8b5cf6","#64748b","#db2777"]
+
+[theme.sidebar]
+backgroundColor = "#1e1b4b"
+textColor = "#f5f3ff"
+secondaryBackgroundColor = "#312e81"
+primaryColor = "#a78bfa"
+
+[client]
+toolbarMode = "minimal"

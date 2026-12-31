@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+streamlit>=1.51
+plotly
+matplotlib

@@ -1,0 +1,6 @@
+input,knn_val_acc,logreg_val_acc
+raw pixels (784),0.9474,0.901
+binary 1-bit (784),0.9296,0.884
+row+column sums (56),0.8466,0.7838
+4x4 block means (49),0.9304,0.875
+PCA (50),0.9604,0.9042

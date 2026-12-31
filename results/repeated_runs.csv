@@ -1,0 +1,13 @@
+seed,model,settings,train_images,train_acc,val_acc,train_s,predict_s,size_mb,verdict
+1,Random Forest,{'n_estimators': 100},45000,1.0,0.9678,8.410314798355103,0.0746726989746093,114.677781,"Acceptable, overfitting"
+2,Random Forest,{'n_estimators': 100},45000,1.0,0.9682,8.692312479019165,0.0669360160827636,114.015667,"Acceptable, overfitting"
+3,Random Forest,{'n_estimators': 100},45000,1.0,0.9676,8.350116491317749,0.0644352436065673,114.492597,"Acceptable, overfitting"
+1,MLP (PyTorch),"{'epochs': 15, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9924,0.9764,6.332068681716919,0.0042195320129394,0.40708,"Good enough, good fit"
+2,MLP (PyTorch),"{'epochs': 15, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.991,0.9786,6.269089937210083,0.0043046474456787,0.40708,"Good enough, good fit"
+3,MLP (PyTorch),"{'epochs': 15, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9896,0.974,6.240195989608765,0.0043201446533203,0.40708,"Good enough, good fit"
+1,CNN (PyTorch),"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9976,0.99,78.04002261161804,0.3928651809692383,0.900136,"Good enough, good fit"
+2,CNN (PyTorch),"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9958,0.9896,81.28372573852539,0.4324414730072021,0.900136,"Good enough, good fit"
+3,CNN (PyTorch),"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9966,0.9906,81.77049851417542,0.4257683753967285,0.900136,"Good enough, good fit"
+1,RNN: GRU,"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.995,0.985,133.90084600448608,0.2407231330871582,0.644136,"Good enough, good fit"
+2,RNN: GRU,"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9924,0.9868,137.71762490272522,0.2257084846496582,0.644136,"Good enough, good fit"
+3,RNN: GRU,"{'epochs': 10, 'lr': 0.001, 'hidden': 128, 'dropout': 0.3}",45000,0.9936,0.987,126.56438994407654,0.22791838645935059,0.644136,"Good enough, good fit"
