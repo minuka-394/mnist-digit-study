@@ -37,8 +37,11 @@ def style(): st.markdown(CSS, unsafe_allow_html=True)
 def hero(title, text):
     st.markdown(f'<div class="hero"><h1>{title}</h1><p>{text}</p></div>', unsafe_allow_html=True)
 
-@st.cache_data(show_spinner="Loading MNIST...")
-def load(): return data.load()
+@st.cache_resource(show_spinner="Loading MNIST...")
+def load():                      # one shared copy (saves memory); read-only so no page can change it
+    d = data.load()
+    for a in d.values(): a.flags.writeable = False
+    return d
 
 def read(name):
     path = name if name.endswith(".csv") else f"results/{name}.csv"

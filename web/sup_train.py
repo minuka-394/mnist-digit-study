@@ -70,7 +70,9 @@ with one:
 with everything:
     n_all = st.select_slider("Training images for each model", [2000, 10000, 20000, 50000], 50000)
     st.write("Trains every model with the settings chosen on validation. With all 50,000 images this can take well over an hour on a laptop.")
-    if st.button("Train all models", type="primary"):
+    online = os.path.exists("/mount/src")     # Streamlit Community Cloud: too small for this long job
+    if online: st.info("Training all models is switched off on the online demo. Run the site on your computer to use it.")
+    if st.button("Train all models", type="primary", disabled=online):
         bar, log = st.progress(0.0), st.empty()
         done = []
         for i, m in enumerate(NAMES):
